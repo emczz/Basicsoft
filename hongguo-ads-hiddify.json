@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "pangolin-sdk-toutiao.com",
+        "pangolin-sdk-toutiao-b.com",
+        "pglstatp-toutiao.com",
+        "ads3-normal.zijieapi.com",
+        "ads5-normal.zijieapi.com"
+      ]
+    },
+    {
+      "domain": [
+        "api-access.pangolin-sdk-toutiao.com",
+        "api-access.pangolin-sdk-toutiao1.com",
+        "log-api.pangolin-sdk-toutiao.com",
+        "p6-ad-sign.byteimg.com",
+        "p9-ad-sign.byteimg.com",
+        "ads0-normal-lq.zijieapi.com",
+        "ads1-normal-lq.zijieapi.com",
+        "ads2-normal-lq.zijieapi.com",
+        "ads3-normal-lq.zijieapi.com",
+        "ads4-normal-lq.zijieapi.com",
+        "ads5-normal-lq.zijieapi.com",
+        "effect.snssdk.com",
+        "i.snssdk.com",
+        "is.snssdk.com",
+        "i-lq-snssdk.com",
+        "mcs.snssdk.com",
+        "security-lq.snssdk.com"
+      ]
+    }
+  ]
+}
